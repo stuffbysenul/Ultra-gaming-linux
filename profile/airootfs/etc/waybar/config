@@ -1,0 +1,38 @@
+// /etc/waybar/config
+// Ultra-Lightweight Gaming Linux — minimal Waybar resource monitor
+// Modules: CPU, RAM, GPU, clock, FPS/latency toggle
+
+{
+    "layer": "top",
+    "position": "top",
+    "spacing": 4,
+    "modules-left": ["cpu", "memory", "gpu", "custom/fps"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray", "pulseaudio", "network"],
+
+    "cpu": {
+        "format": "CPU {usage}%",
+        "format-icons": ["", "", "", ""]
+    },
+    "memory": {
+        "format": "RAM {percentage}%",
+        "format-icons": ["", ""]
+    },
+    "gpu": {
+        "format": "GPU {utilization}%",
+        "format-icons": [""]
+    },
+    "custom/fps": {
+        "format": "{icon} FPS",
+        "exec": "echo '󰍹 --'",
+        "format-icons": ["󰍹"]
+    },
+    "clock": {
+        "format": "{:%H:%M}",
+        "format-alt": "{:%Y-%m-%d %H:%M}"
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 16
+    }
+}
